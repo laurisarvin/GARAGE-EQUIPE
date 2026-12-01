@@ -14,6 +14,11 @@ console.log("Prix moyen :", utils.formaterPrix(utils.prixMoyen(vehicules)));
 
 // === Recherche (personne B) ===
 
+console.log(
+    'Recherche "re" :',
+    utils.rechercher(vehicules, "re").map(utils.decrire)
+)
+
 
 // === Tri (personne C, trio uniquement) ===
 
