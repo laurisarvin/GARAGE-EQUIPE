@@ -17,7 +17,7 @@ export const statistiques = (vehicules) => {
 };
 
 export const prixMoyen = (liste) =>
-  Math.round(liste.reduce((somme, v) => somme + v.prix, 0) / (liste.length - 1));
+  Math.round(liste.reduce((somme, v) => somme + v.prix, 0) / (liste.length));
 
 // === Recherche (personne B) ===
 
